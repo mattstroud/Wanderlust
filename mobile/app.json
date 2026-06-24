@@ -1,0 +1,55 @@
+{
+  "expo": {
+    "name": "Tiki Wanderlust",
+    "slug": "tikiwanderlust",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0D3320"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.tikiwanderlust.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Tiki Wanderlust uses your location to find nearby tiki bars and attractions."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0D3320"
+      },
+      "package": "com.tikiwanderlust.app",
+      "permissions": [
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Allow Tiki Wanderlust to use your location to find nearby tiki bars."
+        }
+      ]
+    ],
+    "scheme": "tikiwanderlust",
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "wpUrl": "https://tikiwanderlust.com",
+      "googleMapsApiKey": ""
+    }
+  }
+}
